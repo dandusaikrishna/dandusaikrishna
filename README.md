@@ -11,8 +11,8 @@ Currently working as a **Software Engineer at Deepta AI Private Limited**, where
 
 - 🔭 Currently working as **Software Engineer I at Deepta.ai** — building analytics dashboards, RBAC systems, and ERP services
 - 💬 Ask me about **Go, Python, Django, FastAPI, ClickHouse, Kafka, and Backend Architecture**
-- 🏆 Solved **710+ problems on LeetCode** (27+ badges)
-- 👨‍🏫 Mentored **50+ students** in DSA & Problem Solving at Smart Interviews
+- 🏆 Solved **700+ problems on LeetCode** (27+ badges)
+- 👨‍🏫 Mentored **100+ students** in DSA & Problem Solving at Smart Interviews
 
 ---
 
@@ -26,9 +26,9 @@ Currently working as a **Software Engineer at Deepta AI Private Limited**, where
 
 ## 🏆 Achievements
 
-- ✅ Solved **730+ problems on LeetCode** (27+ badges)
+- ✅ Solved **700+ problems on LeetCode** (27+ badges)
 - 🥈 Secured **2nd place** in a coding competition by Smart Interviews (2024)
-- 👨‍🏫 Mentored **50+ students** in DSA & Problem Solving
+- 👨‍🏫 Mentored **100+ students** in DSA & Problem Solving
 - ⚡ Promoted from intern to **Software Engineer I within 3 months** at Deepta.ai
 - 🤖 Built **Railway Maintenance** and **Admission Module** — production-deployed systems with AWS, Docker, and Kafka
 
