@@ -54,7 +54,7 @@ I'm currently a Software Engineer at **Wealthy**, where I develop backend servic
 
 - Solved **700+ problems on LeetCode** and earned **27+ badges**.
 - Placed **2nd** in a Smart Interviews coding competition (2024).
-- Mentored **100+ students** in DSA and problem solving.
+- Mentored **50+ students** in DSA and problem solving.
 - Promoted from intern to **Software Engineer I in 3 months** at Deepta AI.
 - Built two production systems, **Railway Maintenance** and **Admission Module**, deployed with AWS, Docker, and Kafka.
 
